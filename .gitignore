@@ -1,0 +1,4 @@
+chip8.exe
+*.exe
+.qodo/
+.vscode/
